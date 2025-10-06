@@ -1,0 +1,27 @@
+table, thead, th, tbody, tr, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 20px;
+    text-align: center;
+}
+
+thead{
+    background-color: rgb(43, 121, 121);
+    color: white;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+tbody{
+    background-color: rgb(9, 255, 255);
+    font-size: 20px;
+}
+
+tr:hover{
+    background-color: rgb(5, 224, 224);
+}
+
+table{
+    border: 5px solid black;
+    box-shadow: 5px 5px 3px black;
+}
